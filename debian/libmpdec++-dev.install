@@ -1,0 +1,5 @@
+usr/include/*/decimal.hh
+usr/lib/*/libmpdec++.a
+usr/lib/*/libmpdec++.so
+usr/lib/*/pkgconfig/libmpdec++.pc
+usr/share/man/man3/libmpdec++.3

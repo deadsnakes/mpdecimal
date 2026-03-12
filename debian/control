@@ -1,0 +1,58 @@
+Source: mpdecimal
+Standards-Version: 4.7.3
+Maintainer: Ondřej Surý <ondrej@debian.org>
+Section: libs
+Build-Depends:
+ debhelper-compat (= 13),
+Vcs-Browser: https://salsa.debian.org/debian/mpdecimal
+Vcs-Git: https://salsa.debian.org/debian/mpdecimal.git
+Homepage: https://www.bytereef.org/mpdecimal/
+
+Package: libmpdec-dev
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Depends:
+ libmpdec4 (= ${binary:Version}),
+ ${misc:Depends},
+Description: library for decimal floating point arithmetic (development files)
+ mpdecimal is a package for correctly-rounded arbitrary precision decimal
+ floating point arithmetic.
+
+Package: libmpdec4
+Architecture: any
+Multi-Arch: same
+Section: libs
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+Pre-Depends:
+ ${misc:Pre-Depends},
+Description: library for decimal floating point arithmetic (runtime library)
+ mpdecimal is a package for correctly-rounded arbitrary precision decimal
+ floating point arithmetic.
+
+Package: libmpdec++-dev
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Depends:
+ libmpdec++4 (= ${binary:Version}),
+ libmpdec-dev (= ${binary:Version}),
+ ${misc:Depends},
+Description: library for decimal floating point arithmetic (C++ development files)
+ mpdecimal is a package for correctly-rounded arbitrary precision decimal
+ floating point arithmetic.
+
+Package: libmpdec++4
+Architecture: any
+Multi-Arch: same
+Section: libs
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+Pre-Depends:
+ ${misc:Pre-Depends},
+Description: library for decimal floating point arithmetic (C++ runtime library)
+ mpdecimal is a package for correctly-rounded arbitrary precision decimal
+ floating point arithmetic.

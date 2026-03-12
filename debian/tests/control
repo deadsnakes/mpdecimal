@@ -1,0 +1,13 @@
+Tests: official
+Depends: libmpdec-dev,
+	 build-essential,
+	 unzip,
+	 curl
+Restrictions: needs-internet, build-needed
+
+Tests: official++
+Depends: libmpdec++-dev,
+	 build-essential,
+	 unzip,
+	 curl
+Restrictions: needs-internet, build-needed

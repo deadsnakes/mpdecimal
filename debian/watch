@@ -1,0 +1,4 @@
+Version: 5
+
+Source: https://www.bytereef.org/@PACKAGE@/download.html
+Matching-Pattern: .*/@PACKAGE@-(\d.*)@ARCHIVE_EXT@

@@ -1,0 +1,6 @@
+usr/include/*/mpdecimal.h
+usr/lib/*/libmpdec.a
+usr/lib/*/libmpdec.so
+usr/lib/*/pkgconfig/libmpdec.pc
+usr/share/man/man3/libmpdec.3
+usr/share/man/man3/mpdecimal.3
