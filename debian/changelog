@@ -1,3 +1,9 @@
+mpdecimal (4.0.1-6+noble1) noble; urgency=medium
+
+  * rebuild for noble
+
+ -- Anthony Sottile <asottile@umich.edu>  Fri, 15 May 2026 18:35:00 -0400
+
 mpdecimal (4.0.1-6) unstable; urgency=medium
 
   * Team upload.
